@@ -2,12 +2,12 @@ import '../styles/main.css'
 
 const api = {
   endpoint: 'https://api.openweathermap.org/data/2.5/',
-  key: '77fc3821b7e37a09204b855f9791e47e',
+  key: import.meta.env.VITE_WEATHER_KEY,
 }
 
 const pexels = {
   endpoint: 'https://api.pexels.com/v1/search',
-  key: 'nlfQf76saScQoXG0xOMSNn9eyXVAmXFvDNB30NwLa5czTY9g4dFbCxCb',
+  key: import.meta.env.VITE_PEXELS_KEY,
 }
 
 const weatherGradients = {
